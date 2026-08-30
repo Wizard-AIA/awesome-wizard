@@ -5,7 +5,7 @@
 > A curated list of awesome playbooks, sample datasets, community skills, model recipes, and integrations for **[Wizard](https://github.com/Wizard-AIA/Wizard-w2)** — the local-first autonomous data analysis agent.
 
 [![GitHub Stars](https://img.shields.io/github/stars/Wizard-AIA/Wizard-w2?style=social)](https://github.com/Wizard-AIA/Wizard-w2)
-[![Docs](https://img.shields.io/badge/Docs-wizard--aia.github.io-blue)](https://wizard-aia.github.io/docs/)
+[![Docs](https://img.shields.io/badge/Docs-wizardw2.vercel.app-blue)](https://wizardw2.vercel.app/docs)
 [![License](https://img.shields.io/badge/License-BSD_3--Clause-blue.svg)](LICENSE)
 [![Homebrew](https://img.shields.io/badge/brew-wizard-green)](https://github.com/Wizard-AIA/homebrew-wizard)
 
@@ -28,7 +28,7 @@
 ## 🌟 Core Ecosystem
 
 - **[Wizard Core](https://github.com/Wizard-AIA/Wizard-w2)** — The autonomous analytical engine, FastAPI backend, Next.js UI, and Go CLI daemon.
-- **[Documentation Site](https://wizard-aia.github.io/docs/)** — Official guides, installation walkthroughs, and architecture specifications.
+- **[Documentation Site](https://wizardw2.vercel.app/docs)** — Official guides, installation walkthroughs, and architecture specifications.
 - **[Skills Registry](https://github.com/Wizard-AIA/skills)** — Centralized community registry for `SKILL.md` analytical instructions.
 - **[Homebrew Tap](https://github.com/Wizard-AIA/homebrew-wizard)** — Official macOS & Linux package installer (`brew install Wizard-AIA/wizard/wizard`).
 
